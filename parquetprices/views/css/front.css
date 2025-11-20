@@ -1,0 +1,95 @@
+/**
+ * Parquet Prices Display Module - Frontend Styles
+ * 
+ * @author    ATECH
+ * @copyright 2025 ATECH
+ * @version   1.0.0
+ */
+
+/* Precio unitario como principal */
+.parquet-unit-price-main {
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.parquet-unit-price-main .parquet-price-value {
+    color: #ff6b6b;
+}
+
+/* Precio del paquete como secundario */
+.parquet-package-price-secondary {
+    font-size: 1em;
+    color: #666;
+    margin: 10px 0;
+    padding: 8px 12px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.parquet-package-price-secondary .parquet-label {
+    font-weight: normal;
+    margin-right: 5px;
+}
+
+.parquet-package-price-secondary .parquet-price-value {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Ocultar el precio unitario pequeño original de PrestaShop */
+.product-prices .product-unit-price {
+    display: none !important;
+}
+
+/* Responsive - Móviles */
+@media (max-width: 768px) {
+    .parquet-unit-price-main {
+        font-size: 1.6em;
+        margin: 10px 0;
+    }
+    
+    .parquet-package-price-secondary {
+        font-size: 0.9em;
+        padding: 6px 10px;
+    }
+}
+
+/* Responsive - Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .parquet-unit-price-main {
+        font-size: 1.8em;
+    }
+}
+
+/* Compatibilidad con tema Warehouse */
+.product-prices .parquet-unit-price-main {
+    order: -1; /* Colocar primero en flexbox */
+}
+
+/* Asegurar que el precio del paquete aparezca después */
+.product-prices .parquet-package-price-secondary {
+    order: 1;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* Animación suave al cargar */
+.parquet-unit-price-main,
+.parquet-package-price-secondary {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

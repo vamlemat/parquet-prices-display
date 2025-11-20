@@ -1,0 +1,37 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.buildpath
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+*~
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (por si hay desarrollo frontend)
+node_modules/
+package-lock.json
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
